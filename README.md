@@ -43,7 +43,3 @@ Have an idea for another mildly inconvenient Finnish adventure?
 Take a number over at [GitHub Issues](https://github.com/mellissa/finn-takes-a-number/issues).
 
 Your feedback will be processed in the order it was received.
-
----
-
-*Made with sisu, coffee and a healthy respect for personal space.*
