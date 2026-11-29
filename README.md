@@ -7,7 +7,7 @@ You are Matti or Maija Meikäläinen, an exceptionally average
 Finn with a few errands to run and absolutely no desire to
 speak to anyone.
 
-Armed with a little *sisu*, a few euros and an appreciation
+Armed with a little sisu, a few euros and an appreciation
 for personal space, you must navigate eight very Finnish queues.
 
 **Take a number. Drink some coffee. Avoid eye contact.**
