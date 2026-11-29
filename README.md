@@ -1,7 +1,7 @@
 # A Finnish adventure awaits!
 Queue to receive unrewarding benefits in a cold and difficult environment.
 
-## :finland: Finn Takes a Number
+## <img src="https://flagcdn.com/w40/fi.png" width="25" alt="Finland"> Finn Takes a Number
 
 You are Matti or Maija Meikäläinen, an exceptionally average
 Finn with a few errands to run and absolutely no desire to
