@@ -29,7 +29,7 @@ Should you persevere, you may even find yourself in the
 legendary *ämpärijono*, pursuing the ultimate Finnish
 treasure: **a free plastic bucket.**
 
-## 🪣 About the game
+## <img src="https://raw.githubusercontent.com/googlefonts/noto-emoji/main/png/128/emoji_u1faa3.png" width="25" alt="Bucket"> About the game
 
 A little English-language, text-based adventure played
 entirely in your terminal.
