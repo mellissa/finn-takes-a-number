@@ -1,5 +1,5 @@
 # A Finnish adventure awaits!
-> Queue to receive unrewarding benefits in a cold and difficult environment.
+Queue to receive unrewarding benefits in a cold and difficult environment.
 
 ## 🇫🇮 Finn Takes a Number
 
